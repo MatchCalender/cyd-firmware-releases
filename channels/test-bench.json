@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 1796571080,
+  "serial": 1796675087,
   "channel": "test-bench",
   "board": "fnk0104",
   "default_app": "matchcal",
@@ -17,12 +17,12 @@
       "sig": "MEQCICdZAGc850jZA8rKhcLIjM7C/QB8ZWrpqrvskCzcHjHZAiBnax6E/01Rhz41C331fiw+sHyKPQigPxk/6np9m6tgqA=="
     },
     "matchcal": {
-      "name": "Matchcalender",
-      "version": "1.0.5",
-      "url": "https://github.com/MatchCalender/cyd-firmware-releases/releases/download/matchcal-v1.0.5/matchcal-1.0.5-fnk0104.bin",
-      "size": 2005632,
-      "sha256": "3e1b47db5a39d6f9e62cb7efe3f06b3664f6e890c0a94bf9ea7a200b0cf71a0f",
-      "sig": "MEUCIA3h7uJWoo30n8jzbDmaki8tlmsWxAgSiaMZm99RoxJGAiEAkKgTdOsAr4VuGOlNcS8hB4DzT9nBdODIzoITTtyW3Tk="
+      "name": "Matchcalender_crest",
+      "version": "1.0.7",
+      "url": "https://github.com/MatchCalender/cyd-firmware-releases/releases/download/matchcal-v1.0.7/matchcal-1.0.7-fnk0104.bin",
+      "size": 2005568,
+      "sha256": "d95a06f0d1d14741dceb69fcde163f2601ced444d530a265188e0d5ea1a95aa1",
+      "sig": "MEYCIQCOxkHe/KgOKobvitmbIp6MF9+cPWd0uNfQTKvreUPg9QIhAKTHj1RJmUC1/eHEvyUA8USYe8Ir+t882LBLcJqGD0FH"
     },
     "hello_blue": {
       "name": "hello_blue",
