@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "serial": 1796677325,
+  "serial": 1798389735,
   "channel": "matchcalender",
   "board": "fnk0104",
   "default_app": "matchcal",
@@ -10,11 +10,11 @@
   "apps": {
     "matchcal": {
       "name": "Matchcalender",
-      "version": "1.0.7",
-      "url": "https://github.com/MatchCalender/cyd-firmware-releases/releases/download/matchcal-v1.0.7/matchcal-1.0.7-fnk0104.bin",
-      "size": 2005568,
-      "sha256": "d95a06f0d1d14741dceb69fcde163f2601ced444d530a265188e0d5ea1a95aa1",
-      "sig": "MEYCIQCOxkHe/KgOKobvitmbIp6MF9+cPWd0uNfQTKvreUPg9QIhAKTHj1RJmUC1/eHEvyUA8USYe8Ir+t882LBLcJqGD0FH"
+      "version": "1.0.8",
+      "url": "https://github.com/MatchCalender/cyd-firmware-releases/releases/download/matchcal-v1.0.8/matchcal-1.0.8-fnk0104.bin",
+      "size": 2059696,
+      "sha256": "9c32d08497745eee99096e2eb4a26706b8d8a66edc82d53720efb48c05a7fd4c",
+      "sig": "MEUCIQD1Zci/JdTx3BOVeJYjtgC5SqYktwqm7RDP4fRJLJHO3wIgQQNgcDk58maStTIFpfQV+tWEnechbaBvxQUVsDXXmXM="
     }
   }
 }
